@@ -1,0 +1,47 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Aspirin 500mgs",
+    "Notes": "For pain relief and fever",
+    "ExpiryDate": "2025-12-31T00:00:00",
+    "Quantity": 150,
+    "Price": 5.99,
+    "Brand": "Bayer"
+  },
+  {
+    "Id": 2,
+    "FullName": "Paracetamol 500mg",
+    "Notes": "For mild to moderate pain",
+    "ExpiryDate": "2025-03-15T00:00:00",
+    "Quantity": 4,
+    "Price": 3.5,
+    "Brand": "GlaxoSmithKline"
+  },
+  {
+    "Id": 3,
+    "FullName": "Ibuprofen 200mg",
+    "Notes": "Anti-inflammatory pain reliever",
+    "ExpiryDate": "2026-06-30T00:00:00",
+    "Quantity": 75,
+    "Price": 4.25,
+    "Brand": "Advil"
+  },
+  {
+    "Id": 4,
+    "FullName": "Amoxicillin 500mg",
+    "Notes": "Antibiotic for bacterial infections",
+    "ExpiryDate": "2025-02-10T00:00:00",
+    "Quantity": 25,
+    "Price": 12.99,
+    "Brand": "GSK"
+  },
+  {
+    "Id": 5,
+    "FullName": "Vitamin C 1000mg",
+    "Notes": "Immune system support",
+    "ExpiryDate": "2026-12-31T00:00:00",
+    "Quantity": 200,
+    "Price": 8.75,
+    "Brand": "Nutrilite"
+  }
+]

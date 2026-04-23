@@ -1,0 +1,106 @@
+@{
+    ViewData["Title"] = "Medicines Management";
+}
+
+<div class="container-fluid mt-5">
+    <div class="row mb-4">
+        <div class="col-md-8">
+            <h1>Medicines Management</h1>
+        </div>
+        <div class="col-md-4">
+            <button class="btn btn-primary float-end" data-bs-toggle="modal" data-bs-target="#addMedicineModal">
+                Add New Medicine
+            </button>
+        </div>
+    </div>
+
+    <div class="row mb-3">
+        <div class="col-md-6">
+            <div class="input-group">
+                <input type="text" class="form-control" id="searchInput" placeholder="Search by medicine name or brand...">
+                <button class="btn btn-outline-secondary" type="button" id="searchBtn">Search</button>
+                <button class="btn btn-outline-secondary" type="button" id="clearSearchBtn">Clear</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="table-responsive">
+                <table class="table table-hover" id="medicinesTable">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Medicine Name</th>
+                            <th>Brand</th>
+                            <th>Quantity</th>
+                            <th>Price</th>
+                            <th>Expiry Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="medicinesTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Add/Edit Medicine Modal -->
+<div class="modal fade" id="addMedicineModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalTitle">Add New Medicine</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="medicineForm">
+                    <div class="mb-3">
+                        <label for="fullName" class="form-label">Medicine Name *</label>
+                        <input type="text" class="form-control" id="fullName" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="brand" class="form-label">Brand *</label>
+                        <input type="text" class="form-control" id="brand" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="quantity" class="form-label">Quantity *</label>
+                        <input type="number" class="form-control" id="quantity" min="0" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="price" class="form-label">Price *</label>
+                        <input type="number" class="form-control" id="price" min="0" step="0.01" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="expiryDate" class="form-label">Expiry Date *</label>
+                        <input type="date" class="form-control" id="expiryDate" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="notes" class="form-label">Notes</label>
+                        <textarea class="form-control" id="notes" rows="3"></textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" id="saveMedicineBtn">Save Medicine</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Color Legend -->
+<div class="row mt-4">
+    <div class="col-12">
+        <h6>Color Indicators:</h6>
+        <div>
+            <span class="badge" style="background-color: #ffcccc; color: black;">Red: Expiry date less than 30 days</span>
+            <span class="badge" style="background-color: #ffff99; color: black;">Yellow: Quantity in stock less than 10</span>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/medicines.js" asp-append-version="true"></script>
+}
